@@ -1,6 +1,6 @@
 # How to develop impala be code using vscode plugins
 
-The best way to develop c++ in vscode is to use clangd，[clangd](https://github.com/clangd/clangd) is a c++ language server，used by many IDEs including clion. We just need to install clangd on the host and install a plugin called clangd in vscode to use it.
+The best way to develop c++ in vscode is to use clangd，[clangd](https://github.com/clangd/clangd) is a c++ language server，used by many IDEs including clion. We just need to install clangd on the host and install a plugin called clangd in vscode to use it. All plugins mentioned in this article are already included in vscode-impala-pack.
 
 # Steps
 
