@@ -15,7 +15,7 @@ The best way to develop c++ in vscode is to use clangd，[clangd](https://github
     
     ![image](https://user-images.githubusercontent.com/13869645/192264066-5693ab28-ecbb-4497-9a94-8c605437a059.png)
 
-4. install a plugin called clangd in vscode，and set the path of clangd
+4. set the path of clangd
 
     ![image](https://user-images.githubusercontent.com/13869645/192264962-88630e47-6a1e-43d4-b335-7e5ac6b2e72e.png)
 
@@ -49,7 +49,7 @@ The best way to develop c++ in vscode is to use clangd，[clangd](https://github
 
 3. How to debug
 
-   Install the codelldb plugin，edit the .vscode/launch.json file in the project directory and add the following settings，then start the impala cluster and select the debug window attach in vscode to debug:
+   Use the codelldb plugin，edit the .vscode/launch.json file in the project directory and add the following settings，then start the impala cluster and select the debug window attach in vscode to debug:
    
     ```json
       {
