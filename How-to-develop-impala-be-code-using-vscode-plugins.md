@@ -37,7 +37,7 @@ The best way to develop c++ in vscode is to use clangd，[clangd](https://github
       
       2. tar -xf glibc-2.18.tar.gz && cd glibc-2.18 && mkdir build && cd build
 
-      3. `./configure --prefix=/usr --disable-profile --enable-add-ons --with-headers=/usr/include --with-binutils=/usr/bin`
+      3. `../configure --prefix=/usr --disable-profile --enable-add-ons --with-headers=/usr/include --with-binutils=/usr/bin`
 
       4. make -j8 && sudo make install
 
